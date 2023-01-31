@@ -1,3 +1,5 @@
+# Chat Bot has been removed.
+
 ## Sections
 * [Chat Bot](https://github.com/Crazy-Crew/ChatManager/wiki/Chat-Bot#chat-bot)
 * [Understanding Chat Bot](https://github.com/Crazy-Crew/ChatManager/wiki/Chat-Bot#understanding-chat-bot-top)
