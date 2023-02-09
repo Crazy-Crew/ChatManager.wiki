@@ -20,7 +20,7 @@ Essentials Placeholders:
 * {ess_player_nickname} - Shows the players nickname.
 
 Deluxe Tags Placeholders:
-* {deluxetag_tag} - Shows the players current tag from deluxe tags.
+* %deluxetag_tag% - Shows the players current tag from deluxe tags.
 
 MCore Factions Placeholders:
 * {factions_faction} - Shows the players current faction name.
