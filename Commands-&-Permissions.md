@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+
 # Chat Manager
 
 ChatManager has a lot of commands and permissions, so please read this page entirely before asking for help. 
