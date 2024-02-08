@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+
 **Hex Color Codes**
 
 Hex color codes was added and supported to chat manager in v3.6.8 where almost every message chat manager has to offer supports for the use of hex color codes. The messages it doesn't support are the ones that are hard coded into the plugin and users chat messages, meaning players cant use them when they type in chat. 
