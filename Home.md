@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+----
+
 Welcome to the ChatManager wiki!
 
 Chat Manager is an advanced chat management plugin that has been in development for two and a half years! Chat Manager has just about everything you need for the best chat management possible! We offer everything you need to reduce the amount of spam, caps, ads, swearing, bot attacks on your server!
