@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+
 ## Sections
 * [Understanding Chat Radius](https://github.com/Crazy-Crew/ChatManager/wiki/Chat-Radius#understanding-chat-radius-top)
 * [How to use Chat Radius](https://github.com/Crazy-Crew/ChatManager/wiki/Chat-Radius#how-to-use-chat-radius-top)
