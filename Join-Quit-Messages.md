@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+
 ## Sections
 
 * [Understanding First Join Messages](https://github.com/Crazy-Crew/ChatManager/wiki/Join-&-Quit-Messages#understanding-first-join-messages-top)
