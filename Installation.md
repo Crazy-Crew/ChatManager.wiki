@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+
 The installation process is extremely simple.
 Always avoid using the '/reload' command as its known that it can cause problems with chat manager and other plugins on your server.
 
