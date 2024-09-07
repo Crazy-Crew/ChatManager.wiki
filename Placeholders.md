@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> The wiki has been moved! You can now find it here: https://docs.crazycrew.us/chatmanager/home
+> The wiki has been moved! You can now find it here: https://docs.crazycrew.us/docs/category/chatmanager
 
 These are all the available placeholders Chat Manager has build into the plugin. These placeholders can be used for the chat format, auto broadcast, first join, join, quit messages, actionbar, title messages, motd, private message, and more sections.
 
